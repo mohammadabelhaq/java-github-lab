@@ -1,0 +1,19 @@
+1. pass by Value vs reference
+
+primitive (num) : unchanged after method call
+
+obj (box.value) : can change after method call
+
+java passes primitives by value, obj references by value
+
+2. static
+
+static variable cnt : shared by all instances, increments per obj
+
+access : className.variable preferred (counter.cnt)
+
+3. constants (final)
+
+cannot reassign (PI example)
+
+static + final : class-level const, shared by all instances
